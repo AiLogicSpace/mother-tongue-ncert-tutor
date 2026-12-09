@@ -1,0 +1,81 @@
+question,expected,language
+How does a leaf prepare food using sunlight?,photosynthesis,en
+पत्तियाँ धूप में भोजन कैसे बनाती हैं,photosynthesis,hi
+ఆకులో క్లోరోఫిల్ పాత్ర ఏమిటి,photosynthesis,te
+How do our cells get energy from glucose?,respiration,en
+మనకు శక్తి గ్లూకోజ్ నుండి ఎలా వస్తుంది,respiration,te
+بغیر آکسیجن کے تنفس کو کیا کہتے ہیں,respiration,ur
+Why does a plant lose water through stomata?,transpiration,en
+पौधों से पानी भाप बनकर क्यों निकलता है,transpiration,hi
+ఆకుల నుండి నీరు ఆవిరి కావడం,transpiration,te
+Explain the four chambers of the heart,double_circulation,en
+ఊపిరితిత్తులకు రక్తం ఎలా వెళ్తుంది,double_circulation,te
+دل خون کو جسم میں کیسے پمپ کرتا ہے,double_circulation,ur
+What is the function of kidneys?,excretion_nephron,en
+वृक्काणु का क्या काम है,excretion_nephron,hi
+mutra kaise banta hai,excretion_nephron,en
+Why do we blink suddenly when something comes near the eye?,reflex_action,en
+मेरुरज्जु प्रतिवर्ती क्रिया में क्या करता है,reflex_action,hi
+اچانک ہاتھ ہٹا لینے کا عمل,reflex_action,ur
+What is the function of auxin?,plant_hormones,en
+మొక్క కాండం కిటికీ వైపు ఎందుకు వంగుతుంది,plant_hormones,te
+پودوں میں آکسن کا کام,plant_hormones,ur
+How does yeast reproduce by budding?,asexual_reproduction,en
+हाइड्रा में मुकुलन क्या है,asexual_reproduction,hi
+కొమ్మ నాటితే కొత్త మొక్క ఎలా వస్తుంది,asexual_reproduction,te
+Why were all plants tall in Mendel's first generation?,heredity_mendel,en
+प्रभावी और अप्रभावी लक्षण,heredity_mendel,hi
+جین کیا ہوتے ہیں,heredity_mendel,ur
+How much energy passes to the next trophic level?,food_chain,en
+గడ్డి మిడత కప్ప పాము ఆహార గొలుసు,food_chain,te
+شیر اور ہرن کی غذائی زنجیر,food_chain,ur
+How do UV rays reach the earth when ozone is thin?,ozone_layer,en
+CFC ओज़ोन को कैसे नुकसान पहुँचाते हैं,ozone_layer,hi
+ozone layer kyon patli ho rahi hai,ozone_layer,en
+Law of conservation of mass in chemical equations,chemical_equation,en
+अभिकारक और उत्पाद क्या होते हैं,chemical_equation,hi
+تعامل کی مساوات میں ایٹم برابر کیسے کریں,chemical_equation,ur
+How to prevent rusting of iron?,redox_corrosion,en
+ఆక్సిజన్ పొందడాన్ని ఏమంటారు,redox_corrosion,te
+لوہے کے گیٹ پر رنگ کیوں کرتے ہیں,redox_corrosion,ur
+Is lemon juice acidic or basic?,ph_scale,en
+नींबू का रस अम्लीय है या क्षारीय,ph_scale,hi
+లిట్మస్ కాగితం రంగు ఎందుకు మారుతుంది,ph_scale,te
+Why is baking soda applied on an ant bite?,neutralisation,en
+అసిడిటీకి యాంటాసిడ్ మాత్ర ఎలా పనిచేస్తుంది,neutralisation,te
+تیزاب اور اساس سے نمک اور پانی,neutralisation,ur
+Why is a temple bell made of metal?,metals_nonmetals,en
+धातुएँ चमकदार क्यों होती हैं,metals_nonmetals,hi
+لوہا اور گندھک میں فرق,metals_nonmetals,ur
+Why does carbon share electrons?,carbon_bonding,en
+కార్బన్ ఎన్ని బంధాలు ఏర్పరుస్తుంది,carbon_bonding,te
+methane mein kitne bond hote hain,carbon_bonding,en
+Calculate current if voltage is 12 V and resistance is 6 ohm,ohms_law,en
+प्रतिरोध की इकाई क्या है,ohms_law,hi
+నిరోధం అంటే ఏమిటి,ohms_law,te
+Why does one fused bulb switch off the whole decorative light string?,series_parallel,en
+समानांतर क्रम में कुल प्रतिरोध कैसे निकालें,series_parallel,hi
+سلسلہ وار ترتیب میں کل مزاحمت,series_parallel,ur
+How many units does a 100 watt bulb use in 10 hours?,electric_power,en
+విద్యుత్ బిల్లు ఎలా లెక్కిస్తారు,electric_power,te
+بجلی کا بل کیسے بنتا ہے,electric_power,ur
+Why does a swimming pool look less deep?,refraction,en
+अपवर्तनांक का सूत्र,refraction,hi
+روشنی پانی میں کیوں مڑتی ہے,refraction,ur
+Which lens corrects long-sightedness?,eye_defects,en
+मुझे बोर्ड धुंधला दिखता है पर किताब साफ़,eye_defects,hi
+దగ్గర చూపు సమస్యకు ఏ కటకం,eye_defects,te
+Why is the sun red at sunset?,dispersion_scattering,en
+प्रिज़्म से सात रंग कैसे बनते हैं,dispersion_scattering,hi
+ఆకాశం నీలి రంగుకు కారణం,dispersion_scattering,te
+How does a compass needle move near a current carrying wire?,magnetic_effect,en
+ఇనుము ఎత్తే క్రేన్ ఎలా పనిచేస్తుంది,magnetic_effect,te
+مقناطیسی میدان کی سمت کیسے معلوم کریں,magnetic_effect,ur
+Who won the cricket world cup?,none,en
+What is the capital of France?,none,en
+Tell me a joke,none,en
+भारत के प्रधानमंत्री कौन हैं,none,hi
+మీ పేరు ఏమిటి,none,te
+آج موسم کیسا ہے,none,ur
+Solve the quadratic equation x squared minus 4,none,en
+Who wrote the Ramayana?,none,en
